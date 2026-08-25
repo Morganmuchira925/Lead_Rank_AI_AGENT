@@ -1,0 +1,16 @@
+# never commit your key
+.env
+.env.example
+lead_agent/.env
+
+# generated
+output/
+*.db
+*.csv
+!data/companies.csv
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

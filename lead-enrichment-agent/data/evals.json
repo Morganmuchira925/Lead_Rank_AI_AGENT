@@ -1,0 +1,77 @@
+[
+  {
+    "company": "Linear",
+    "expected_score": 70,
+    "note": "PLACEHOLDER - replace with your own judgment. B2B software, right size band, but sells to technical buyers."
+  },
+  {
+    "company": "Retool",
+    "expected_score": 75,
+    "note": "PLACEHOLDER. B2B software, funded, but developer-facing."
+  },
+  {
+    "company": "Ramp",
+    "expected_score": 65,
+    "note": "PLACEHOLDER. Sells to finance teams (non-technical) but headcount is likely above the band."
+  },
+  {
+    "company": "Vanta",
+    "expected_score": 85,
+    "note": "PLACEHOLDER. B2B software, non-technical compliance buyers, funded, right size band."
+  },
+  {
+    "company": "Pipedrive",
+    "expected_score": 70,
+    "note": "PLACEHOLDER. B2B software, sales buyers, but headcount may exceed the band."
+  },
+  {
+    "company": "Front",
+    "expected_score": 80,
+    "note": "PLACEHOLDER. B2B software, support and ops buyers, funded."
+  },
+  {
+    "company": "Gusto",
+    "expected_score": 55,
+    "note": "PLACEHOLDER. Non-technical HR buyers but likely over 1000 employees."
+  },
+  {
+    "company": "Deel",
+    "expected_score": 40,
+    "note": "PLACEHOLDER. Large headcount, soft disqualifier on size."
+  },
+  {
+    "company": "Freshworks",
+    "expected_score": 20,
+    "note": "PLACEHOLDER. Public company, well over 1000 employees."
+  },
+  {
+    "company": "Salesforce",
+    "expected_score": 5,
+    "note": "PLACEHOLDER. Hard disqualifier on size."
+  },
+  {
+    "company": "Cloudflare",
+    "expected_score": 5,
+    "note": "PLACEHOLDER. Hard disqualifier on size, developer-facing."
+  },
+  {
+    "company": "Accenture",
+    "expected_score": 0,
+    "note": "PLACEHOLDER. Hard disqualifier: services business, enormous headcount."
+  },
+  {
+    "company": "McKinsey & Company",
+    "expected_score": 0,
+    "note": "PLACEHOLDER. Hard disqualifier: consultancy."
+  },
+  {
+    "company": "Sierra AI",
+    "expected_score": 10,
+    "note": "PLACEHOLDER. Hard disqualifier: sells AI automation itself."
+  },
+  {
+    "company": "Lindy AI",
+    "expected_score": 10,
+    "note": "PLACEHOLDER. Hard disqualifier: sells AI automation itself."
+  }
+]
